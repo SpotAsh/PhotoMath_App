@@ -1,4 +1,6 @@
+flask
+flask-cors
 numpy
 opencv-python
-matplotlib
 tensorflow
+Pillow
